@@ -6,7 +6,7 @@ from pathlib import Path
 from datetime import datetime
 
 st.set_page_config(page_title="UAV Ground Station", layout="wide")
-st.title("UAV Ground Station — Demo")
+st.title("UAV Ground Station")
 
 
 def new_mission():
